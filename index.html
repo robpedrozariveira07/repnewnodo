@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agentes de IA para tu negocio | Nodo Digital Agency (demo)</title>
-<meta name="claude:search" content="Demo de diseño de una landing en español para Nodo Digital Agency, agencia de agentes de IA con n8n. Fondo hueso claro con bandas oscuras, tipografía condensada, acentos azules, chat animado en un teléfono, escalera de 5 servicios con precios, flujo de n8n animado, tarjetas de Claude, ChatGPT, Gemini y n8n, preguntas frecuentes y formulario.">
+<meta name="claude:search" content="Demo de diseño de una landing en español para Nodo Digital Agency, agencia de agentes de IA con n8n. Fondo hueso claro con bandas oscuras, tipografía condensada y acentos azules; chat animado, escalera de servicios con precios, flujo de n8n animado, catálogo filtrable de agentes y automatizaciones con lo que logras, caso real con números, antes y después, herramientas de IA, preguntas frecuentes y formulario.">
 <meta name="description" content="Demo de diseño: un agente de IA que contesta, agenda y da seguimiento en WhatsApp, Instagram y Messenger. Lo diseñamos, lo instalamos y lo mantenemos.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#F4F4F0">
@@ -365,6 +365,67 @@ footer{padding:72px 0 40px}
 @media (max-width:860px){.ft{grid-template-columns:1fr 1fr}}
 
 
+
+/* ===== builds catalog ===== */
+.tabs{display:inline-flex;gap:4px;padding:5px;border-radius:999px;background:#fff;box-shadow:var(--sh-1);margin-bottom:28px;flex-wrap:wrap}
+.tabs button{border:0;background:none;height:40px;padding:0 18px;border-radius:999px;font:500 15px/1 var(--body);color:var(--gray);transition:background .25s,color .25s}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.tabs button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.builds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.bd{background:#fff;border-radius:var(--r-md);padding:24px;box-shadow:var(--sh-1);display:flex;flex-direction:column;gap:14px;transition:transform .5s var(--ease),box-shadow .5s var(--ease),opacity .35s}
+.bd:hover{transform:translateY(-4px);box-shadow:var(--sh-2)}
+.bd[hidden]{display:none}
+.bd .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.bd .ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:var(--tint);color:var(--blue)}
+.bd .ic svg{width:22px;height:22px}
+.bd .cat{font:500 12px/1 var(--body);color:var(--mute);letter-spacing:.04em}
+.bd h3{font:600 19px/1.25 var(--body)}
+.bd p{font-size:15px;color:var(--gray);line-height:1.5}
+.bd .trig{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12.5px;color:var(--gray)}
+.bd .trig span{padding:6px 9px;border-radius:8px;background:var(--bone)}
+.bd .trig i{width:14px;height:1.5px;background:var(--blue2);font-style:normal}
+.bd .win{margin-top:auto;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,rgba(43,75,255,.07),rgba(110,134,255,.04));font-size:14.5px;line-height:1.45}
+.bd .win b{display:block;font:600 12px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+@media (max-width:1000px){.builds{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.builds{grid-template-columns:1fr}}
+
+/* ===== case study ===== */
+.case-big{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:var(--r-xl);overflow:hidden;background:var(--ink);color:#fff;box-shadow:var(--sh-3)}
+.case-big .l{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:22px}
+.case-big .l .kick{color:var(--blue2)}
+.case-big .l p{color:var(--soft);font-size:17px;line-height:1.55;max-width:48ch}
+.case-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:6px}
+.case-nums div{background:var(--surf);border:1px solid var(--dline);border-radius:16px;padding:18px 16px}
+.case-nums b{display:block;font-family:var(--display);font-weight:800;font-stretch:75%;font-size:clamp(34px,3.4vw,48px);line-height:1;letter-spacing:-.02em}
+.case-nums span{display:block;margin-top:8px;font-size:13px;color:var(--mute);line-height:1.35}
+.case-big .r{position:relative;padding:clamp(28px,4vw,56px);background:
+  radial-gradient(60% 60% at 80% 20%,rgba(110,134,255,.45),transparent 70%),
+  radial-gradient(50% 50% at 10% 90%,rgba(255,138,61,.25),transparent 70%),#14161B;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.cstep{display:grid;grid-template-columns:40px 1fr auto;gap:14px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(6px);border-radius:16px;padding:14px 16px}
+.cstep .n{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(110,134,255,.2);color:var(--blue2);font-weight:600}
+.cstep b{display:block;font-weight:600;font-size:15px}
+.cstep small{color:var(--mute);font-size:13px}
+.cstep em{font-style:normal;font-size:12px;color:#5BD994;background:rgba(27,168,90,.14);padding:5px 9px;border-radius:999px;white-space:nowrap}
+.cquote{margin-top:6px;font-size:14px;color:var(--mute);border-left:0;padding:0}
+@media (max-width:900px){.case-big{grid-template-columns:1fr}.case-nums{grid-template-columns:1fr 1fr 1fr}}
+@media (max-width:480px){.case-nums{grid-template-columns:1fr}}
+
+/* ===== before / after ===== */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ba > div{border-radius:var(--r-lg);padding:clamp(24px,3vw,36px)}
+.ba .bef{background:#EBEBE5}
+.ba .aft{background:var(--blue);color:#fff;box-shadow:0 24px 48px -24px rgba(43,75,255,.6)}
+.ba h3{font-family:var(--display);font-weight:800;font-stretch:75%;font-size:clamp(28px,3vw,40px);line-height:1;letter-spacing:-.02em;margin-bottom:22px}
+.ba ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ba li{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:baseline;font-size:16px;line-height:1.45}
+.ba li time{font:500 13px/1 var(--body);font-variant-numeric:tabular-nums;opacity:.6}
+.ba .bef li{color:var(--gray)}
+@media (max-width:860px){.ba{grid-template-columns:1fr}}
+
+/* proof strip */
+.proof{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--gray)}
+.proof b{display:block;font-family:var(--display);font-weight:800;font-stretch:75%;font-size:30px;line-height:1;color:var(--ink);letter-spacing:-.01em;margin-bottom:4px}
+
 /* ===== marquee ===== */
 .mq{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .mq-t{display:flex;gap:14px;width:max-content;animation:mq 38s linear infinite}
@@ -462,9 +523,9 @@ footer{padding:72px 0 40px}
       <div class="nav">
         <a href="#servicios">Servicios</a>
         <a href="#flujo">Agentes n8n</a>
+        <a href="#construimos">Qué hacemos</a>
+        <a href="#resultados">Resultados</a>
         <a href="#herramientas">Herramientas</a>
-        <a href="#como">Cómo funciona</a>
-        <a href="#nosotros">Nosotros</a>
         <a href="#faq">Preguntas</a>
       </div>
       <a class="btn pri sm" href="#contacto"><span>Agenda tu demo</span><span class="ar"><svg width="12" height="12"><use href="#arr"/></svg></span></a>
@@ -488,6 +549,11 @@ footer{padding:72px 0 40px}
       <div class="price-line rv d4">
         <div class="avatars" aria-hidden="true"><span style="background:#2B4BFF">A</span><span style="background:#0E0F12">M</span><span style="background:#6E86FF">L</span></div>
         <span>Desde <b>$4,900 MXN al mes</b>. Funcionando en unas 2 semanas.</span>
+      </div>
+      <div class="proof rv d4">
+        <div><b>250</b>inscripciones para una<br>academia en CDMX</div>
+        <div><b>$360</b>costo por alumno<br>nuevo con anuncios</div>
+        <div><b>24/7</b>WhatsApp contestando<br>sin descanso</div>
       </div>
     </div>
 
@@ -597,6 +663,24 @@ footer{padding:72px 0 40px}
       </div>
       <div class="flow-foot"><span>Flujos a tu nombre</span><span>En tu servidor o en la nube</span><span>Revisión mensual de conversaciones</span><span>Paso a humano en 1 clic</span></div>
     </div>
+  </div>
+</section>
+
+<!-- BUILDS -->
+<section class="sec" id="construimos">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="kick rv">Lo que construimos</span>
+      <h2 class="disp h2 rv d1">Agentes y automatizaciones para cada parte de tu negocio.</h2>
+      <p class="lead rv d2">Cada uno es un flujo de n8n hecho a la medida. Empieza con uno y suma los demás cuando veas resultados.</p>
+    </div>
+    <div class="tabs rv" role="tablist" aria-label="Filtrar por área">
+      <button role="tab" aria-selected="true" data-f="todo">Todo</button>
+      <button role="tab" aria-selected="false" data-f="atender">Atender</button>
+      <button role="tab" aria-selected="false" data-f="vender">Vender</button>
+      <button role="tab" aria-selected="false" data-f="operar">Operar</button>
+    </div>
+    <div class="builds" id="builds"><article class="bd rv d0" data-cat="atender"><div class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span><span class="cat">Atender</span></div><h3>Agente de WhatsApp e Instagram</h3><p>Contesta precios, horarios y dudas con la información real de tu negocio, en segundos y con tu tono.</p><div class="trig" aria-label="Flujo"><span>Mensaje</span><i></i><span>Claude</span><i></i><span>Respuesta</span></div><div class="win"><b>Lo que logras</b>Ningún mensaje se queda sin respuesta, ni a las 11 de la noche ni en domingo.</div></article><article class="bd rv d1" data-cat="atender"><div class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span class="cat">Atender</span></div><h3>Agente de citas y recordatorios</h3><p>Agenda dentro del chat en tus horarios reales, confirma un día antes y reagenda si alguien cancela.</p><div class="trig" aria-label="Flujo"><span>Chat</span><i></i><span>Calendar</span><i></i><span>Recordatorio</span></div><div class="win"><b>Lo que logras</b>Agenda llena y menos citas perdidas, sin que nadie de tu equipo toque el teléfono.</div></article><article class="bd rv d2" data-cat="vender"><div class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7.5V19l-4 1v-7.5L4 5Z"/></svg></span><span class="cat">Vender</span></div><h3>Calificación de interesados</h3><p>Hace las preguntas correctas, separa a quien está listo para comprar y lo manda a tu CRM con su historial.</p><div class="trig" aria-label="Flujo"><span>Lead</span><i></i><span>Preguntas</span><i></i><span>CRM</span></div><div class="win"><b>Lo que logras</b>Tu equipo solo habla con gente lista para comprar.</div></article><article class="bd rv d0" data-cat="vender"><div class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg></span><span class="cat">Vender</span></div><h3>Seguimiento automático</h3><p>Escribe a quien no contestó a las 24 horas, a los 3 días y a la semana, con mensajes distintos cada vez.</p><div class="trig" aria-label="Flujo"><span>Sin respuesta</span><i></i><span>Espera</span><i></i><span>WhatsApp</span></div><div class="win"><b>Lo que logras</b>Recuperas interesados que hoy se enfrían y se van con la competencia.</div></article><article class="bd rv d1" data-cat="vender"><div class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h3l6 4V6L7 10H4ZM17 9a4 4 0 0 1 0 6"/></svg></span><span class="cat">Vender</span></div><h3>Anuncios conectados al agente</h3><p>Campañas en Meta que llevan directo a WhatsApp, donde el agente atiende cada clic al momento.</p><div class="trig" aria-label="Flujo"><span>Meta Ads</span><i></i><span>WhatsApp</span><i></i><span>Cita</span></div><div class="win"><b>Lo que logras</b>Sabes cuánto te cuesta cada cita, no solo cada clic.</div></article><article class="bd rv d2" data-cat="operar"><div class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="6" width="18" height="12" rx="3"/><circle cx="12" cy="12" r="2.5"/></svg></span><span class="cat">Operar</span></div><h3>Cobranza y recordatorios de pago</h3><p>Avisa antes de la fecha, manda el link de pago y registra quién ya pagó, sin perseguir a nadie.</p><div class="trig" aria-label="Flujo"><span>Sheets</span><i></i><span>WhatsApp</span><i></i><span>Pago</span></div><div class="win"><b>Lo que logras</b>Menos cuentas vencidas y cero mensajes incómodos de tu parte.</div></article><article class="bd rv d0" data-cat="operar"><div class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="cat">Operar</span></div><h3>Reporte semanal automático</h3><p>Cada lunes recibes en WhatsApp cuántos mensajes, citas y ventas hubo, y qué anuncio funcionó.</p><div class="trig" aria-label="Flujo"><span>Datos</span><i></i><span>n8n</span><i></i><span>Reporte</span></div><div class="win"><b>Lo que logras</b>Decides con números sin abrir cinco aplicaciones.</div></article><article class="bd rv d1" data-cat="operar"><div class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M8 4.5A3.5 3.5 0 0 0 5 9a3.5 3.5 0 0 0 0 6 3.5 3.5 0 0 0 7 1M16 4.5A3.5 3.5 0 0 1 19 9a3.5 3.5 0 0 1 0 6 3.5 3.5 0 0 1-7 1"/></svg></span><span class="cat">Operar</span></div><h3>Asistente interno con tus procesos</h3><p>Un Claude o ChatGPT entrenado con tus manuales, precios y políticas, para que tu equipo pregunte ahí.</p><div class="trig" aria-label="Flujo"><span>Manuales</span><i></i><span>Claude</span><i></i><span>Equipo</span></div><div class="win"><b>Lo que logras</b>Tu equipo resuelve dudas sin interrumpirte a ti.</div></article><article class="bd rv d2" data-cat="operar"><div class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1L19 8a2.1 2.1 0 0 0-3-3L5 16l-1 4ZM14 7l3 3"/></svg></span><span class="cat">Operar</span></div><h3>Contenido con IA</h3><p>Ideas, guiones de video y textos para tus redes con la voz de tu marca, listos para revisar y publicar.</p><div class="trig" aria-label="Flujo"><span>Ideas</span><i></i><span>Claude</span><i></i><span>Calendario</span></div><div class="win"><b>Lo que logras</b>Publicas cada semana sin quedarte en blanco.</div></article></div>
   </div>
 </section>
 
@@ -767,6 +851,35 @@ footer{padding:72px 0 40px}
   </div>
 </section>
 
+<!-- CASE -->
+<section class="sec" id="resultados">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="kick rv">Resultados</span>
+      <h2 class="disp h2 rv d1">Lo que pasa cuando todo está conectado.</h2>
+    </div>
+    <div class="case-big rv">
+      <div class="l">
+        <span class="kick">Caso · Academia de baile, CDMX</span>
+        <h3 class="disp h3" style="font-size:clamp(30px,3.2vw,44px)">250 alumnos nuevos con anuncios y un WhatsApp que nunca deja de contestar.</h3>
+        <p>La academia recibía mensajes que nadie alcanzaba a responder. Conectamos anuncios en Meta con un WhatsApp automatizado que contesta, agenda la clase de prueba y da seguimiento.</p>
+        <div class="case-nums">
+          <div><b class="cnt" data-to="250">250</b><span>inscripciones nuevas</span></div>
+          <div><b class="cnt" data-to="360" data-pre="$">$360</b><span>por cada alumno nuevo</span></div>
+          <div><b>24/7</b><span>WhatsApp contestando</span></div>
+        </div>
+      </div>
+      <div class="r">
+        <div class="cstep"><span class="n">1</span><div><b>Anuncio en Meta</b><small>Video de clase real, botón a WhatsApp</small></div><em>Activo</em></div>
+        <div class="cstep"><span class="n">2</span><div><b>WhatsApp automatizado</b><small>Contesta precios y horarios al momento</small></div><em>24/7</em></div>
+        <div class="cstep"><span class="n">3</span><div><b>Clase de prueba agendada</b><small>Con recordatorio un día antes</small></div><em>Agendada</em></div>
+        <div class="cstep"><span class="n">4</span><div><b>Inscripción</b><small>Medida en el tablero, por anuncio</small></div><em>$360 c/u</em></div>
+        <p class="cquote">Espacio para el testimonio del cliente, con su permiso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- WHY US -->
 <section class="sec" id="nosotros">
   <div class="wrap why">
@@ -774,7 +887,6 @@ footer{padding:72px 0 40px}
       <span class="kick rv">Por qué Nodo</span>
       <h2 class="disp h2 rv d1" style="margin-top:20px">Antes de venderlo, lo usamos en nuestros propios negocios.</h2>
       <p class="lead rv d2">No somos una agencia que revende un chatbot. Diseñamos el sistema completo, del anuncio a la cita, y lo medimos en pesos.</p>
-      <div class="case rv d3"><span class="n">$360</span><p>por cada alumno nuevo en una <b>academia de baile en CDMX</b>: 250 inscripciones con Meta Ads y WhatsApp automatizado.</p></div>
       <div class="flags rv d4"><span>México</span><span>Estados Unidos</span><span>Canadá</span><span>Australia</span><span>Nueva Zelanda</span></div>
     </div>
     <figure class="founder rv d2" style="margin:0">
@@ -784,32 +896,36 @@ footer{padding:72px 0 40px}
   </div>
 </section>
 
-<!-- COMPARE -->
+<!-- BEFORE AFTER -->
 <section class="sec" style="padding-top:0">
   <div class="wrap">
     <div class="sec-hd">
-      <span class="kick rv">La diferencia</span>
-      <h2 class="disp h2 rv d1">Un chatbot de plantilla contra un agente de Nodo.</h2>
+      <span class="kick rv">Un día en tu negocio</span>
+      <h2 class="disp h2 rv d1">Antes y después de tu agente.</h2>
     </div>
-    <div class="cmp rv d2">
-      <table>
-        <thead><tr><th></th><th>Chatbot de plantilla</th><th class="us">Agente de Nodo</th></tr></thead>
-        <tbody>
-          <tr><td>Cómo contesta</td><td>Menús de botones y respuestas fijas.</td><td class="us">Conversación natural, con tu tono y tu información.</td></tr>
-          <tr><td>Agenda</td><td>Manda un link y espera.</td><td class="us">Agenda en tu calendario dentro del chat.</td></tr>
-          <tr><td>Seguimiento</td><td>No existe.</td><td class="us">Recordatorios y seguimiento hasta cerrar o descartar.</td></tr>
-          <tr><td>Casos delicados</td><td>Se atora o contesta mal.</td><td class="us">Te pasa la conversación a una persona al momento.</td></tr>
-          <tr><td>Quién lo mantiene</td><td>Tú, a prueba y error.</td><td class="us">Nosotros, con revisión cada mes.</td></tr>
-        </tbody>
-      </table>
-      <div class="cmp-cards">
-        <div class="cc"><h4>Cómo contesta</h4><div><p>Menús de botones</p><p>Conversación natural</p></div></div>
-        <div class="cc"><h4>Agenda</h4><div><p>Manda un link</p><p>Agenda en el chat</p></div></div>
-        <div class="cc"><h4>Seguimiento</h4><div><p>No existe</p><p>Hasta cerrar o descartar</p></div></div>
-        <div class="cc"><h4>Casos delicados</h4><div><p>Se atora</p><p>Pasa a una persona</p></div></div>
-        <div class="cc"><h4>Mantenimiento</h4><div><p>Tú solo</p><p>Nosotros, cada mes</p></div></div>
+    <div class="ba">
+      <div class="bef rv">
+        <h3>Antes</h3>
+        <ul>
+          <li><time>9:00</time>Abres WhatsApp y hay 23 mensajes de anoche sin contestar.</li>
+          <li><time>11:30</time>Tres personas preguntaron precio y nunca volvieron.</li>
+          <li><time>15:00</time>Una cita no llegó porque nadie le recordó.</li>
+          <li><time>19:00</time>No sabes cuál anuncio trajo a los clientes de hoy.</li>
+          <li><time>23:00</time>Sigues contestando desde la cama.</li>
+        </ul>
+      </div>
+      <div class="aft rv d1">
+        <h3>Con Nodo</h3>
+        <ul>
+          <li><time>9:00</time>Los mensajes de anoche ya tienen respuesta y 4 citas agendadas.</li>
+          <li><time>11:30</time>A quien preguntó precio ya le llegó su seguimiento.</li>
+          <li><time>15:00</time>Todas las citas recibieron recordatorio ayer.</li>
+          <li><time>19:00</time>El tablero dice cuánto costó cada cita y de qué anuncio vino.</li>
+          <li><time>23:00</time>El agente atiende. Tú descansas.</li>
+        </ul>
       </div>
     </div>
+    <p class="ladder-note">Ejemplo ilustrativo de un día típico.</p>
   </div>
 </section>
 
@@ -912,6 +1028,8 @@ footer{padding:72px 0 40px}
     qa.classList.toggle('open',open);b.setAttribute('aria-expanded',open);
   }));
 
+  const tabs=[...document.querySelectorAll('.tabs button')];
+  tabs.forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;tabs.forEach(t=>t.setAttribute('aria-selected',t===b));document.querySelectorAll('#builds .bd').forEach(c=>{c.hidden=!(f==='todo'||c.dataset.cat===f);c.classList.add('in')})}));
   document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();e.currentTarget.classList.add('done')});
 
   // chat sequence
@@ -975,6 +1093,8 @@ footer{padding:72px 0 40px}
   if(fill)gsap.fromTo(fill,{'--p':0},{'--p':1,ease:'none',scrollTrigger:{trigger:'#servicios',start:'top 75%',end:'center 50%',scrub:true}});
   // counters
   document.querySelectorAll('.case .n').forEach(el=>{const v={n:0};gsap.to(v,{n:360,duration:1.6,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 85%'},onUpdate:()=>el.textContent='$'+Math.round(v.n)})});
+  document.querySelectorAll('.cnt').forEach(el=>{const to=+el.dataset.to,pre=el.dataset.pre||'',v={n:0};gsap.to(v,{n:to,duration:1.8,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'},onUpdate:()=>el.textContent=pre+Math.round(v.n)})});
+  gsap.from('.cstep',{x:40,opacity:0,duration:.9,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:'.case-big',start:'top 70%'}});
   // dark bands widen
   gsap.utils.toArray('.dark').forEach(d=>gsap.fromTo(d,{clipPath:'inset(4% 3% 4% 3% round 32px)'},{clipPath:'inset(0% 0% 0% 0% round 32px)',ease:'none',scrollTrigger:{trigger:d,start:'top 95%',end:'top 35%',scrub:true}}));
 })();
